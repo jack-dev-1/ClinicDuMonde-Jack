@@ -1,0 +1,10 @@
+.sf/
+.sfdx/
+node_modules/
+.env
+.sf/
+.sfdx/
+.env
+.env.*
+node_modules/
+*.log

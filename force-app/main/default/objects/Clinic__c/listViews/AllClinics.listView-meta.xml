@@ -1,0 +1,2 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata"><fullName>AllClinics</fullName><columns>NAME</columns><columns>Clinic_Name__c</columns><columns>Other_Clinic_Details__c</columns><columns>Product_Count__c</columns><filterScope>Everything</filterScope><label>Toutes les cliniques</label></ListView>

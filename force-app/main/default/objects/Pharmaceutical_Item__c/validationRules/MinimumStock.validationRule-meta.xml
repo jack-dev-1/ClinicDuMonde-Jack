@@ -1,0 +1,2 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata"><fullName>MinimumStock</fullName><active>true</active><errorConditionFormula>OR(ISBLANK(Quantity_In_Stock__c), Quantity_In_Stock__c &lt;= 5)</errorConditionFormula><errorMessage>Le stock doit être supérieur à 5.</errorMessage></ValidationRule>
