@@ -32,9 +32,11 @@ ClinicDuMonde est une application Salesforce permettant de gérer les cliniques,
 
 ## Livrables
 
-- `force-app/` : code source et configuration Salesforce.
-- `Captures/` : captures d'écran des résultats.
-- `Demo_ClinicDuMonde_JackAlrishan.mp4` : vidéo de démonstration.
+- Code source et configuration Salesforce : `force-app/`
+- Captures d'écran des résultats : `Captures/`
+- Vidéo de démonstration : [Télécharger la vidéo](https://github.com/jack-dev-1/ClinicDuMonde-Jack/releases)
+
+La vidéo est disponible dans la section Releases du dépôt GitHub.
 
 ## Résultats des tests
 
