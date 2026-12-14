@@ -1,20 +1,54 @@
-# ClinicDuMonde — projet Salesforce DX
+# ClinicDuMonde – TP Salesforce
 
-Base de travail indépendante. API 65.0.
+**Auteur : Jack Alrishan**  
+**Collège de Bois-de-Boulogne**
+
+## Présentation du projet
+
+ClinicDuMonde est une application Salesforce permettant de gérer les cliniques, les produits pharmaceutiques et les fournisseurs.
+
+## Fonctionnalités réalisées
+
+- Création et consultation des cliniques.
+- Conversion automatique des noms des cliniques en majuscules.
+- Validation du nom des cliniques et des quantités en stock.
+- Gestion des produits pharmaceutiques et des fournisseurs.
+- Relation Master-Detail entre les cliniques et les produits.
+- Calcul automatique du nombre de produits par clinique.
+- Recherche dynamique avec Lightning Web Components (LWC).
+- Soumission automatique des produits contenant du fentanyl à un processus d'approbation.
+- Gestion des profils, des rôles et des permissions.
+- Notification par courriel lors de la création d'une clinique.
+
+## Technologies utilisées
+
+- Salesforce Lightning
+- Apex et SOQL
+- Lightning Web Components
+- Flow Builder
+- Salesforce CLI
+- Visual Studio Code
+- Git et GitHub
+
+## Livrables
+
+- `force-app/` : code source et configuration Salesforce.
+- `Captures/` : captures d'écran des résultats.
+- `Demo_ClinicDuMonde_JackAlrishan.mp4` : vidéo de démonstration.
+
+## Résultats des tests
+
+Le déploiement Salesforce a été réalisé avec succès. Le test Apex présente un taux de réussite de 100 %.
+
+La recherche des cliniques, le calcul du nombre de produits et la soumission automatique pour approbation ont été vérifiés.
+
+L'envoi du courriel est accepté par Salesforce, mais sa réception reste à confirmer.
+
+Le profil et le rôle de l'utilisateur de test sont configurés. La connexion avec ce compte reste à confirmer.
 
 ## Déploiement
-`sf project deploy start --source-dir force-app --target-org ClinicOrg`
 
-`sf org assign permset --name ClinicAccess --target-org ClinicOrg`
+```bash
+sf project deploy start --source-dir force-app --target-org ClinicAdmin
+```
 
-`sf apex run test --class-names ClinicDirectoryTest --target-org ClinicOrg --result-format human --wait 10`
-
-## Configuration à terminer dans Setup
-- Vérifier les objets et affecter les layouts si nécessaire. Si des objets existent déjà sous les mêmes API names, ne pas déployer sans vérifier les conflits.
-- App Manager: créer une Lightning App ClinicDuMonde avec les trois onglets. Lightning App Builder: créer une App Page et glisser Répertoire des cliniques, activer et ajouter au menu.
-- Email: le code utilise actuellement l'adresse de l'utilisateur connecté. Remplacer UserInfo.getUserEmail() par l'adresse du manager avant livraison si nécessaire. Vérifier Deliverability et réception.
-- Créer profil et rôle, utilisateur test, attribuer ClinicAccess et vérifier les droits.
-- Créer et activer le processus classique d'approbation Fentanyl avec critère CONTAINS(LOWER(Drug_Name__c), "fentanyl"). Créer un Flow after-save à la création pour soumettre automatiquement les médicaments correspondants au processus. Choisir un approbateur autorisé.
-- Captures réelles et vidéo à réaliser après essais.
-
-Non testé dans une org Salesforce. Les champs, noms API et layouts sont des choix de conception à vérifier.
